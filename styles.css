@@ -54,10 +54,7 @@ p { margin: 0 0 1rem; color: var(--muted); }
 ul { padding-left: 1.2rem; color: var(--muted); }
 .note { margin-top: 1rem; }
 .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.demo { display: grid; min-height: 8rem; place-items: center; margin-bottom: 1rem; border-radius: .55rem; font-size: 1.4rem; font-weight: 800; letter-spacing: .1em; }
-.cafe { background: #f1d6bb; color: #56331d; }
-.ropa { background: #e3dff2; color: #3b3058; }
-.tag { display: inline-block; margin-bottom: .55rem; padding: .12rem .5rem; background: #eef4ee; border-radius: 1rem; font-size: .8rem; }
+.demo { display: block; width: 100%; height: auto; margin-bottom: 1rem; border-radius: .55rem; }
 details { border-bottom: 1px solid var(--border); max-width: 52rem; }
 summary { cursor: pointer; padding-block: .75rem; font-weight: 700; }
 .contact { border: 1px solid var(--border); padding: clamp(1.25rem, 6vw, 3rem); border-radius: .9rem; background: #f2f8ef; }
